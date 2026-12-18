@@ -1,0 +1,6 @@
+{
+  "name": "PETVERSE",
+  "description": "Digital Pet Identity, Healthcare Passport, Preventive Care, and Emergency Ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
